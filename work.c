@@ -4,7 +4,13 @@ void show(int numbers[], size_t length) {
         printf("Value %d: %d\n", i + 1, numbers[i]);
     }
 }
-
+void addition(int numbers[], size_t length) {
+    int add = 0;
+    for (size_t i = 0; i < length; i++) {
+        add += numbers[i];
+    }
+    printf("Sum: %d\n", add);
+}
 void miangin(int numbers[], size_t length) {
     int sum = 0;
     for (size_t i = 0; i < length; i++) {
@@ -12,6 +18,7 @@ void miangin(int numbers[], size_t length) {
     }
     double average = (double)sum / length;
     printf("Average: %.2lf\n", average);
+    printf("sum: %d\n", sum);
 }
 int main(){
     int numbers[10];
